@@ -57,13 +57,11 @@ This is cosmetic CSS/HTML work. When editing `index.html` / `styles.css`:
 - Do not spin up the dev server unless Illan asks for a link.
 - Make the edit, report, stop; Illan inspects by eye.
 
-## Current link-section structure (Aug 2026)
+## Current link-section structure (Dec 2026)
 
 Sections in order:
-1. `🎤 SHOWS` — Illan Textando (toda quinta no Pag15, BH) — links to comediaingressos pague15-as-quintas-20h
-2. `▶ JOGUE` priority CTA — Stand Up Sim (game), plus Will's Locadora row
-3. `▦ É COMEDIANTE OU QUER SER?` — Canal do Illan, Curso do Cômico (locked, em breve), Nerd de Comédia, Comics Legendados (YouTube thumbnail avatar), Guia do Cômico (locked, em breve)
-4. `▦ COISAS LEGAIS` — Will's Locadora
-5. `✦ CONTATO`
+1. `COISAS LEGAIS` — priority CTA is Stanzy (cyan card, jester mark `imagens/stanzy-jester-ink.png`), followed by Stand Up Sim and Will's Locadora rows
+2. `É COMEDIANTE OU QUER SER?` — Canal do Illan, Curso do Comic, Nerd de Comédia, Comics Legendados
+3. `CONTATO`
 
-Note: Curso do Cômico and Guia do Cômico are distinct future items (course vs guide), both rendered as locked/em-breve placeholder rows — not actual links.
+Note: `SHOWS` stays commented off while the schedule is rebuilt. Thumbnails are shown frameless (no blue tile / border behind them); the jester mark is the line-art logo from the Stanzy brand pack (`guiadocomic/public/brand/stanzy-mark-black-jester.png`).
