@@ -373,7 +373,8 @@ h1 {
 }
 
 .stanzy-icon::before {
-  background-image: url("imagens/stanzy-jester-ink.png");
+  background-image: url("imagens/stanzy-circled.png");
+  image-rendering: auto;
 }
 
 .link-copy {

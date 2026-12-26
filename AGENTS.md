@@ -60,8 +60,8 @@ This is cosmetic CSS/HTML work. When editing `index.html` / `styles.css`:
 ## Current link-section structure (Dec 2026)
 
 Sections in order:
-1. `COISAS LEGAIS` — priority CTA is Stanzy (cyan card, jester mark `imagens/stanzy-jester-ink.png`), followed by Stand Up Sim and Will's Locadora rows
+1. `COISAS LEGAIS` — priority CTA is Stanzy (cyan card, circled jester badge `imagens/stanzy-circled.png`), followed by Stand Up Sim and Will's Locadora rows
 2. `É COMEDIANTE OU QUER SER?` — Canal do Illan, Curso do Comic, Nerd de Comédia, Comics Legendados
 3. `CONTATO`
 
-Note: `SHOWS` stays commented off while the schedule is rebuilt. Thumbnails are shown frameless (no blue tile / border behind them); the jester mark is the line-art logo from the Stanzy brand pack (`guiadocomic/public/brand/stanzy-mark-black-jester.png`).
+Note: `SHOWS` stays commented off while the schedule is rebuilt. Thumbnails are shown frameless (no blue tile / border behind them); the Stanzy thumbnail is the same circled logo as the Stanzy landing page: burgundy `#681f2c` circle with the white line-art jester (`imagens/stanzy-circled.png`, built from `guiadocomic/public/brand/stanzy-mark-white-jester.png`).
