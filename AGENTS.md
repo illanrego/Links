@@ -60,7 +60,7 @@ This is cosmetic CSS/HTML work. When editing `index.html` / `styles.css`:
 ## Current link-section structure (Dec 2026)
 
 Sections in order:
-1. `COISAS LEGAIS` — priority CTA is Stanzy (cyan card, circled jester badge `imagens/stanzy-circled.png`), followed by Stand Up Sim and Will's Locadora rows
+1. `COISAS LEGAIS` — priority CTA is Stanzy (cyan card, circled jester badge `imagens/stanzy-circled.png`), followed by Stand Up Sim, Will's Locadora and Cestinha rows (Cestinha links to its landing page, `imagens/cestinha-icon.png`, smooth rendering)
 2. `É COMEDIANTE OU QUER SER?` — Canal do Illan, Curso do Comic, Nerd de Comédia, Comics Legendados
 3. `CONTATO`
 

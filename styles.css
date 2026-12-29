@@ -360,6 +360,11 @@ h1 {
   background-image: url("imagens/wills-locadora-pixel-icon.png");
 }
 
+.cestinha-icon::before {
+  background-image: url("imagens/cestinha-icon.png");
+  image-rendering: auto;
+}
+
 .comics-legendados-icon::before {
   background-image: url("imagens/comics-legendados-icon.jpg");
 }
